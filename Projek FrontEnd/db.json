@@ -1,0 +1,333 @@
+{
+  "profile": {
+    "name": "Imanuel Walintukan",
+    "title": "Student",
+    "image": "/img/WhatsApp Image 2025-10-22 at 22.06.02_d0ca84c0.jpg",
+    "social": {
+      "github": "https://github.com",
+      "linkedin": "https://linkedin.com",
+      "instagram": "https://instagram.com"
+    }
+  },
+  "home": {
+    "typing_words": [
+      "a Student at Filkom",
+      "a Web Developer",
+      "a UI/UX Enthusiast"
+    ]
+  },
+  "about": {
+    "personal_info": {
+      "image": "/img/WhatsApp Image 2025-11-06 at 09.47.18_6a0bee0d.jpg",
+      "details": {
+        "Birthday": "09 December 2004",
+        "Address": "Minahasa, Sulawesi Utara",
+        "Age": "20",
+        "Degree": "Mahasiswa",
+        "Email": "imanuelwalintukan@gmail.com"
+      }
+    },
+    "bio": {
+      "title": "A Passionate Developer and Lifelong Learner",
+      "paragraphs": [
+        "I am a <span class=\"text-[var(--color-primary-light)] font-bold\">FILKOM Unklab</span> student, currently in my 5th semester. My passion lies in creating beautiful, functional, and user-centered digital experiences. From the moment I wrote my first line of code, I was hooked on the process of turning ideas into reality.",
+        "Beyond my studies in Information Systems, I am constantly exploring new technologies and design principles to improve my craft. I believe that great software is not just about code, but about understanding people and solving problems.",
+        "I chose Information Systems because I believe technology is a bridge between ideas and reality. I am not only interested in how code works, but also in how technology can be designed to solve real problems and simplify human life. For me, the most fascinating part is designing systems that are not only technically efficient but also intuitive and enjoyable to use. My hope for the future is to contribute to the development of innovative digital products that have a positive impact on many people."
+      ],
+      "closing": "Above is a brief introduction about myself."
+    },
+    "technologies": [
+      { "name": "React" },
+      { "name": "JavaScript" },
+      { "name": "Python" },
+      { "name": "Figma" }
+    ],
+    "timeline": [
+      { "year": 2023, "title": "Started at Unklab", "description": "Began my journey in computer science, focusing on Information Systems.", "icon": "UniversityIcon" },
+      { "year": 2024, "title": "First React Project", "description": "Built my first interactive web application using the React library.", "icon": "CodeIcon" },
+      { "year": 2025, "title": "Exploring Advanced Topics", "description": "Diving deeper into UI/UX, backend development, and interactive web technologies.", "icon": "CodeIcon" }
+    ],
+    "fun_facts": [
+      { "icon": "🎮", "title": "Gaming", "description": "Game favorit saya adalah Mobile Legends, di mana saya menikmati bermain sebagai role Mage. Saya suka pertarungan tim yang strategis dan tantangan untuk mencapai rank Mythic." },
+      { "icon": "🎵", "title": "Music", "description": "Lagu favorit saya adalah 'The Greatest' oleh Sia. Pesan yang kuat di dalamnya sangat menginspirasi saya. Saya juga suka mendengarkan musik Lo-fi untuk fokus saat coding." },
+      { "icon": "⛰️", "title": "Travel", "description": "Saya suka mendaki gunung dan menikmati alam, terutama melihat sunset dan sunrise. Pendakian saya yang paling berkesan adalah ke Gunung Rinjani, dan saya bermimpi suatu hari nanti bisa melihat sunrise dari puncak Rinjani lagi." }
+    ]
+  },
+  "resume": {
+    "education": {
+      "university": "Universitas Klabat",
+      "period": "2023 - Present",
+      "major": "Faculty of Computer Science, Information Systems.",
+      "courses": [
+        "Data Structures & Algorithms",
+        "Web Development",
+        "Database Systems",
+        "UI/UX Design Principles",
+        "Object-Oriented Programming"
+      ]
+    },
+    "experiences": [
+      {
+        "title": "Personal Portfolio Website",
+        "period": "2025",
+        "description": "Designed and developed this personal portfolio from scratch using React and Tailwind CSS. Implemented interactive features like a theme customizer, parallax effects, and a custom cursor."
+      },
+      {
+        "title": "Placeholder Project 2",
+        "period": "2024",
+        "description": "A brief description of another project, highlighting the problems solved and technologies used. For example, a mobile app concept or a data analysis project."
+      }
+    ],
+    "skills": {
+      "Languages": ["JavaScript (ES6+)", "Python", "HTML5", "CSS3"],
+      "Frameworks & Libraries": ["React", "Node.js", "Express", "Tailwind CSS"],
+      "Tools & Platforms": ["Git & GitHub", "Figma", "Vite", "VS Code"]
+    },
+    "testimonials": [
+      {
+        "quote": "Imanuel is a highly motivated learner who consistently delivers high-quality work. His passion for UI/UX and web development is truly impressive.",
+        "author": "Placeholder Professor",
+        "title": "Professor at FILKOM Unklab"
+      }
+    ]
+  },
+  "certificates": [
+    { "title": "Placeholder Certificate 1", "image": "/img/certificates/cert-1.jpg" },
+    { "title": "Placeholder Certificate 2", "image": "/img/certificates/cert-2.jpg" },
+    { "title": "Placeholder Certificate 3", "image": "/img/certificates/cert-3.jpg" }
+  ],
+  "services": [
+    {
+      "title": "Web Development",
+      "description": "Creating responsive and modern websites using React, HTML, CSS, and JavaScript.",
+      "detailedDescription": "Saya mengembangkan website yang responsif dan modern menggunakan teknologi terkini seperti React, dengan fokus pada performa dan pengalaman pengguna.",
+      "icon": "WebDevelopment"
+    },
+    {
+      "title": "UI/UX Design",
+      "description": "Designing user-friendly and intuitive interfaces.",
+      "detailedDescription": "Saya menciptakan desain antarmuka yang ramah pengguna dan intuitif dengan mempertimbangkan prinsip-prinsip desain dan pengalaman pengguna.",
+      "icon": "UI/UX"
+    },
+    {
+      "title": "Mobile Apps",
+      "description": "Building cross-platform mobile applications.",
+      "detailedDescription": "Saya mengembangkan aplikasi mobile yang kompatibel di berbagai platform dengan menggunakan teknologi cross-platform terkini.",
+      "icon": "MobileApps"
+    },
+    {
+      "title": "Backend Development",
+      "description": "Creating robust server-side applications and APIs.",
+      "detailedDescription": "Saya mengembangkan sistem backend yang kuat dan aman menggunakan Node.js, Express, dan database untuk mendukung aplikasi Anda.",
+      "icon": "Backend"
+    },
+    {
+      "title": "Database Design",
+      "description": "Designing and optimizing database structures.",
+      "detailedDescription": "Saya merancang struktur database yang efisien dan mengoptimalkan kueri untuk performa dan skalabilitas maksimal.",
+      "icon": "Database"
+    },
+    {
+      "title": "SEO Optimization",
+      "description": "Improving website visibility on search engines.",
+      "detailedDescription": "Saya mengoptimalkan website Anda agar lebih mudah ditemukan di mesin pencari dengan teknik SEO terbaru.",
+      "icon": "SEO"
+    }
+  ],
+  "portfolio": {
+    "description": "Berikut adalah beberapa proyek yang telah saya kerjakan, termasuk aplikasi web, desain produk, dan proyek branding.",
+    "items": [
+      {
+        "id": 1, 
+        "title": "App 1", 
+        "category": "app", 
+        "image": "/img/portfolio/app-1.jpeg",
+        "description": "Contoh deskripsi untuk proyek aplikasi pertama. Ini adalah aplikasi yang dikembangkan dengan teknologi terkini.",
+        "technologies": ["React", "Node.js", "MongoDB"]
+      },
+      {
+        "id": 2, 
+        "title": "Product 1", 
+        "category": "product", 
+        "image": "/img/portfolio/product-1.jpeg",
+        "description": "Contoh deskripsi untuk proyek produk pertama. Ini adalah produk digital yang dirancang untuk solusi spesifik.",
+        "technologies": ["Figma", "React", "Express"]
+      },
+      {
+        "id": 3, 
+        "title": "Branding 1", 
+        "category": "branding", 
+        "image": "/img/portfolio/branding-1.jpeg",
+        "description": "Contoh deskripsi untuk proyek branding pertama. Ini mencakup desain logo dan identitas visual.",
+        "technologies": ["Illustrator", "Photoshop", "Figma"]
+      },
+      {
+        "id": 4, 
+        "title": "Books 1", 
+        "category": "books", 
+        "image": "/img/portfolio/books-1.jpg",
+        "description": "Contoh deskripsi untuk proyek buku pertama. Ini adalah buku digital dengan desain yang menarik.",
+        "technologies": ["InDesign", "Photoshop", "Illustrator"]
+      },
+      {
+        "id": 5, 
+        "title": "App 2", 
+        "category": "app", 
+        "image": "/img/portfolio/app-2.jpeg",
+        "description": "Contoh deskripsi untuk proyek aplikasi kedua. Ini adalah aplikasi mobile dengan antarmuka yang intuitif.",
+        "technologies": ["React Native", "Firebase", "Redux"]
+      },
+      {
+        "id": 6, 
+        "title": "Product 2", 
+        "category": "product", 
+        "image": "/img/portfolio/product-2.jpeg",
+        "description": "Contoh deskripsi untuk proyek produk kedua. Ini adalah produk web dengan fokus pengalaman pengguna.",
+        "technologies": ["Vue.js", "Express", "PostgreSQL"]
+      },
+      {
+        "id": 7, 
+        "title": "Branding 3", 
+        "category": "branding", 
+        "image": "/img/portfolio/branding-3.jpeg",
+        "description": "Contoh deskripsi untuk proyek branding ketiga. Ini mencakup rebranding untuk perusahaan startup.",
+        "technologies": ["Photoshop", "Illustrator", "Figma"]
+      },
+      {
+        "id": 8, 
+        "title": "Books 2", 
+        "category": "books", 
+        "image": "/img/portfolio/books-2.jpg",
+        "description": "Contoh deskripsi untuk proyek buku kedua. Ini adalah e-book interaktif dengan animasi.",
+        "technologies": ["InDesign", "Animate", "Illustrator"]
+      },
+      {
+        "id": 9, 
+        "title": "Product 3", 
+        "category": "product", 
+        "image": "/img/portfolio/product-3.jpeg",
+        "description": "Contoh deskripsi untuk proyek produk ketiga. Ini adalah platform e-learning dengan fitur lengkap.",
+        "technologies": ["React", "Node.js", "MongoDB", "Socket.io"]
+      }
+    ]
+  },
+  "contact": {
+    "description": "Ingin bekerja sama atau memiliki pertanyaan? Jangan sungkan untuk menghubungi saya melalui formulir di bawah ini.",
+    "email": "imanuelwaintukan@gmail.com",
+    "social": {
+      "whatsapp": "https://wa.me/62895340716976",
+      "messenger": "https://m.me/imanuel.walintukan"
+    }
+  },
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Budi Santoso",
+      "role": "Project Manager di TechCorp",
+      "content": "Imanuel adalah seorang developer yang sangat berbakat. Dia menyelesaikan proyek kami dengan kualitas yang luar biasa dan dalam tenggang waktu yang ketat.",
+      "avatar": "/img/testimonial-1.jpg",
+      "rating": 5
+    },
+    {
+      "id": 2,
+      "name": "Siti Aminah",
+      "role": "CEO Startup Maju Jaya",
+      "content": "Kami sangat terkesan dengan kreativitas dan pendekatan inovatif Imanuel dalam merancang antarmuka pengguna untuk aplikasi kami.",
+      "avatar": "/img/testimonial-2.jpg",
+      "rating": 5
+    },
+    {
+      "id": 3,
+      "name": "Ahmad Fauzi",
+      "role": "Lead Designer di Creative Studio",
+      "content": "Bekerja dengan Imanuel adalah pengalaman yang luar biasa. Dia menggabungkan keterampilan teknis yang kuat dengan pemahaman yang mendalam tentang desain.",
+      "avatar": "/img/testimonial-3.jpg",
+      "rating": 5
+    }
+  ],
+  "achievements": [
+    {
+      "id": 1,
+      "number": "50+",
+      "label": "Proyek Diselesaikan",
+      "icon": "Projects"
+    },
+    {
+      "id": 2,
+      "number": "98%",
+      "label": "Kepuasan Klien",
+      "icon": "Clients"
+    },
+    {
+      "id": 3,
+      "number": "3+",
+      "label": "Tahun Pengalaman",
+      "icon": "Experience"
+    },
+    {
+      "id": 4,
+      "number": "24/7",
+      "label": "Dukungan",
+      "icon": "Support"
+    }
+  ],
+  "faq": [
+    {
+      "id": 1,
+      "question": "Berapa lama waktu yang dibutuhkan untuk menyelesaikan sebuah proyek?",
+      "answer": "Waktu penyelesaian proyek sangat bervariasi tergantung pada kompleksitas dan ruang lingkup proyek. Proyek sederhana biasanya membutuhkan waktu 1-2 minggu, sementara proyek kompleks bisa memakan waktu 1-3 bulan."
+    },
+    {
+      "id": 2,
+      "question": "Apa saja teknologi yang Anda gunakan?",
+      "answer": "Saya menggunakan berbagai teknologi terkini termasuk React, Node.js, Express, MongoDB, PostgreSQL, dan banyak teknologi lainnya tergantung pada kebutuhan proyek."
+    },
+    {
+      "id": 3,
+      "question": "Apakah Anda menerima proyek freelance?",
+      "answer": "Ya, saya menerima proyek freelance. Silakan hubungi saya melalui form kontak untuk mendiskusikan proyek Anda."
+    },
+    {
+      "id": 4,
+      "question": "Bagaimana proses pembayaran?",
+      "answer": "Pembayaran biasanya dilakukan dalam beberapa tahap sesuai dengan milestone proyek. Kami sepakati persentase pembayaran di awal proyek."
+    },
+    {
+      "id": 5,
+      "question": "Apakah ada garansi atau dukungan pasca-proyek?",
+      "answer": "Ya, saya menyediakan dukungan gratis selama 30 hari setelah penyelesaian proyek. Setelah itu, dukungan tambahan dapat disepakati dengan biaya terpisah."
+    }
+  ],
+  "socialMedia": [
+    {
+      "id": 1,
+      "name": "GitHub",
+      "url": "https://github.com",
+      "color": "hover:text-gray-300"
+    },
+    {
+      "id": 2,
+      "name": "LinkedIn",
+      "url": "https://linkedin.com",
+      "color": "hover:text-blue-400"
+    },
+    {
+      "id": 3,
+      "name": "Instagram",
+      "url": "https://instagram.com",
+      "color": "hover:text-pink-500"
+    },
+    {
+      "id": 4,
+      "name": "Twitter",
+      "url": "https://twitter.com",
+      "color": "hover:text-blue-400"
+    },
+    {
+      "id": 5,
+      "name": "YouTube",
+      "url": "https://youtube.com",
+      "color": "hover:text-red-500"
+    }
+  ]
+}
